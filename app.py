@@ -1,8 +1,5 @@
 import streamlit as st
-try:
-    import cv2
-except:
-    st.error("OpenCV not installed properly")
+import cv2
 import av
 import time
 import threading
